@@ -140,11 +140,19 @@ while(player):
 ```
 
 <hr>
-<h1>
-Output:</h1>
+<h1>Sample Input and Output:</h1>
 <hr>
 
+![image](https://github.com/natsaravanan/19AI405FUNDAMENTALSOFARTIFICIALINTELLIGENCE/assets/87870499/8696111a-a4a7-47cb-ba4b-43a4ef88573f)
+![image](https://github.com/natsaravanan/19AI405FUNDAMENTALSOFARTIFICIALINTELLIGENCE/assets/87870499/4be5bf06-79fa-4fa0-9334-38a33f06060b)
 
-<img width="510" height="835" alt="image" src="https://github.com/user-attachments/assets/9af51d1d-d1fb-4954-a5c6-54471a1e0e61" />
+## Output:
 
 
+<img width="510" height="835" alt="image" src="https://github.com/user-attachments/assets/860e3591-18da-4cec-ac46-13e8e503759f" />
+
+
+
+## Result: 
+
+Therefore, Wumpus World Problem using Python demonstrating Inferences from Propositional Logic solved successfully.

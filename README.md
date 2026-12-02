@@ -140,7 +140,8 @@ while(player):
 ```
 
 <hr>
-<h1>Sample Input and Output:</h1>
+<h1>
+Output:</h1>
 <hr>
 
 
